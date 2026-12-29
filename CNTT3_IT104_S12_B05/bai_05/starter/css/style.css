@@ -188,33 +188,30 @@ main {
   }
 }
 
+/* Máy tính bảng, bề rộng từ 1024 px */
 @media (min-width: 1024px) {
-  .site-header{
+  .site-header {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
   }
-  .page-layout{
+  .page-layout {
     display: flex;
-    flex: 0 0 220px;
-    flex: 1;
     align-items: flex-start;
-    display: flex;
     gap: 32px;
   }
-  .main-nav ul{
-    flex: 1 1 20%;
+  .main-nav ul {
     flex-direction: row;
     gap: 8px;
   }
-  .filter-panel{
+  .filter-panel {
     display:block;
     flex: 0 0 220px;
   }
   .products {
     flex: 1 1 0%;
   }
-  .product-card{
+  .product-card {
     flex-basis: 20%;
   }
 }
